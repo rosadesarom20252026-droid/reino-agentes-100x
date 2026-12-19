@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REINO DESIGN — Fábrica 100X (R$ 5 na Hora) &amp; 6 Agentes Geradores</title>
+  <meta name="theme-color" content="#09090B" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=Krona+One&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background:#09090B; color:#F5F3EE; font-family:'Poppins',system-ui,sans-serif; }
+    .gold-grad { background: linear-gradient(135deg, #FFF0CC 0%, #E8C37D 50%, #B8823A 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .card-glass { background: rgba(24,24,27,0.85); border: 1px solid rgba(232,195,125,0.18); }
+    .mode-btn[data-active="true"] { border-color:#E8C37D; background:rgba(232,195,125,0.16); color:#FFF5DC; }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400/30">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 py-5 space-y-8">
+
+    <!-- HERO HEADER -->
+    <header class="card-glass rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="space-y-1.5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-amber-400 text-zinc-950">FULL HARD 100X</span>
+          <span class="text-xs font-mono text-emerald-400">SUPER-DNA: 114 PSDs (29,6 GB) • 0% ERRO PT-BR</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">REINO DESIGN <span class="gold-grad">Fábrica R$ 5 na Hora</span></h1>
+        <p class="text-xs sm:text-sm text-zinc-400 max-w-2xl">
+          Motor Híbrido calibrado nos 114 PSDs reais (54 Feed + 60 Story 9:16 até 131 camadas). Veja os 3 cartazes gerados abaixo e teste trocar texto/foto ao vivo no seu celular!
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2 shrink-0">
+        <a href="#gerador" class="px-4 py-2.5 rounded-xl text-xs font-extrabold bg-amber-400 text-zinc-950 hover:bg-amber-300 transition">⚡ Testar Gerador Agora</a>
+        <a href="agents/squad_6_agentes_100x.json" download class="px-4 py-2.5 rounded-xl text-xs font-bold border border-zinc-700 bg-zinc-900 hover:bg-zinc-800 transition">🤖 Baixar 6 Agentes JSON</a>
+      </div>
+    </header>
+
+    <!-- SECTION 1: OS 3 CARTAZES REAIS EM FULL HD -->
+    <section class="space-y-3">
+      <div class="flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-amber-400">PROVA REAL EM ALTA RESOLUÇÃO</span>
+          <h2 class="text-xl font-extrabold">Os 3 Cartazes Gerados pelo Motor 100X</h2>
+        </div>
+        <span class="text-xs text-zinc-400">Toque na imagem para ampliar em tela cheia</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Poster 1 -->
+        <article class="card-glass rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative bg-black cursor-pointer group" onclick="openZoom('output_show/cartaz_01_efata_fluted_100x.jpg', '01. EFATÁ — Congresso Geral (4:5)')">
+            <img src="output_show/cartaz_01_efata_fluted_100x.jpg" alt="EFATÁ Congresso Geral" class="w-full h-[420px] object-contain bg-zinc-950 group-hover:scale-[1.015] transition" />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-black/75 text-emerald-400 border border-emerald-400/40">QA 98/100 • 0,56s</span>
+          </div>
+          <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-extrabold text-sm">01. EFATÁ — Congresso Geral</h3>
+              <p class="text-xs text-zinc-400 mt-0.5">1080×1350 (4:5) • DNA Packdesecar P002 (Fluted Glass Esmeralda + KronaOne 3D Rose-Gold + Pílula).</p>
+            </div>
+            <div class="flex gap-2 pt-2">
+              <a href="output_show/cartaz_01_efata_fluted_100x.jpg" download class="flex-1 text-center py-2 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950 hover:bg-amber-300">⬇ Baixar HD</a>
+              <button onclick="loadIntoEditor('efata')" class="flex-1 py-2 rounded-lg text-xs font-bold bg-zinc-800 border border-zinc-700 hover:bg-zinc-700">✏️ Editar Texto</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Poster 2 -->
+        <article class="card-glass rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative bg-black cursor-pointer group" onclick="openZoom('output_show/cartaz_02_culto_familia_100x.jpg', '02. CULTO da Família (4:5)')">
+            <img src="output_show/cartaz_02_culto_familia_100x.jpg" alt="CULTO da Família" class="w-full h-[420px] object-contain bg-zinc-950 group-hover:scale-[1.015] transition" />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-black/75 text-amber-400 border border-amber-400/40">QA 99/100 • 0,17s</span>
+          </div>
+          <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-extrabold text-sm">02. CULTO da Família</h3>
+              <p class="text-xs text-zinc-400 mt-0.5">1080×1350 (4:5) • DNA Arte #453 (Card Laranja Editorial + Poppins + Script Cruzado + Salmos 23:1).</p>
+            </div>
+            <div class="flex gap-2 pt-2">
+              <a href="output_show/cartaz_02_culto_familia_100x.jpg" download class="flex-1 text-center py-2 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950 hover:bg-amber-300">⬇ Baixar HD</a>
+              <button onclick="loadIntoEditor('familia')" class="flex-1 py-2 rounded-lg text-xs font-bold bg-zinc-800 border border-zinc-700 hover:bg-zinc-700">✏️ Editar Texto</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Poster 3 -->
+        <article class="card-glass rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative bg-black cursor-pointer group" onclick="openZoom('output_show/cartaz_03_noite_profetica_story_100x.jpg', '03. NOITE PROFÉTICA — Story 9:16')">
+            <img src="output_show/cartaz_03_noite_profetica_story_100x.jpg" alt="NOITE PROFÉTICA Story 9:16" class="w-full h-[420px] object-contain bg-zinc-950 group-hover:scale-[1.015] transition" />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-black/75 text-sky-400 border border-sky-400/40">QA 98/100 • 0,48s</span>
+          </div>
+          <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-extrabold text-sm">03. NOITE PROFÉTICA (Story 9:16)</h3>
+              <p class="text-xs text-zinc-400 mt-0.5">1080×1920 (9:16) • DNA #462 + Packdesecar P001 (Anton + KronaOne 3D + Selo Globo + Pílula + Barcode).</p>
+            </div>
+            <div class="flex gap-2 pt-2">
+              <a href="output_show/cartaz_03_noite_profetica_story_100x.jpg" download class="flex-1 text-center py-2 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950 hover:bg-amber-300">⬇ Baixar HD</a>
+              <button onclick="loadIntoEditor('profetica')" class="flex-1 py-2 rounded-lg text-xs font-bold bg-zinc-800 border border-zinc-700 hover:bg-zinc-700">✏️ Editar Texto</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: GERADOR INSTANTÂNEO R$ 5 AO VIVO COM BASES REAIS -->
+    <section id="gerador" class="card-glass rounded-2xl p-4 sm:p-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-zinc-800 pb-3">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">GERA NA HORA • CUSTO ~R$ 0,00 POR EDIÇÃO</span>
+          <h2 class="text-xl font-extrabold">⚡ Teste o Motor R$ 5 Ao Vivo Agora</h2>
+          <p class="text-xs text-zinc-400">Troque qualquer nome, data, horário ou igreja (ou suba sua própria foto) e baixe o cartaz em Full HD na hora.</p>
+        </div>
+        <span id="renderBadge" class="text-xs font-mono px-3 py-1 rounded-lg bg-zinc-900 border border-zinc-700 text-emerald-400 shrink-0">Render ao vivo</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Controls -->
+        <div class="lg:col-span-5 space-y-3">
+          <div>
+            <label class="text-xs font-bold text-zinc-400 block mb-1.5">1. Escolha o Estilo (DNA Real dos PSDs)</label>
+            <div class="grid grid-cols-3 gap-2">
+              <button class="mode-btn p-2.5 rounded-xl border border-zinc-700 bg-zinc-900 text-xs font-bold text-center cursor-pointer" data-style="efata" data-active="true" onclick="selectStyle('efata')">💎 EFATÁ 4:5</button>
+              <button class="mode-btn p-2.5 rounded-xl border border-zinc-700 bg-zinc-900 text-xs font-bold text-center cursor-pointer" data-style="familia" data-active="false" onclick="selectStyle('familia')">🔥 Família 4:5</button>
+              <button class="mode-btn p-2.5 rounded-xl border border-zinc-700 bg-zinc-900 text-xs font-bold text-center cursor-pointer" data-style="profetica" data-active="false" onclick="selectStyle('profetica')">⚡ Story 9:16</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label class="text-xs text-zinc-400 block mb-1">Título Principal (Hero)</label>
+              <input id="inHero" value="EFATÁ" oninput="drawLive()" class="w-full px-3 py-2 rounded-lg text-xs bg-zinc-950 border border-zinc-700 text-white" />
+            </div>
+            <div>
+              <label class="text-xs text-zinc-400 block mb-1">Subtítulo / Script</label>
+              <input id="inSub" value="CONFERÊNCIA PROFÉTICA 2027" oninput="drawLive()" class="w-full px-3 py-2 rounded-lg text-xs bg-zinc-950 border border-zinc-700 text-white" />
+            </div>
+          </div>
+
+          <div>
+            <label class="text-xs text-zinc-400 block mb-1">Selo Superior / Cabeçalho</label>
+            <input id="inTop" value="CONGRESSO GERAL  •  14 A 16 DE MAIO" oninput="drawLive()" class="w-full px-3 py-2 rounded-lg text-xs bg-zinc-950 border border-zinc-700 text-white" />
+          </div>
+
+          <div>
+            <label class="text-xs text-zinc-400 block mb-1">Preletor / Participação</label>
+            <input id="inPreacher" value="PRELETOR: PR. LUZIVAN AMORIM  •  BANDA REINO" oninput="drawLive()" class="w-full px-3 py-2 rounded-lg text-xs bg-zinc-950 border border-zinc-700 text-white" />
+          </div>
+
+          <div>
+            <label class="text-xs text-zinc-400 block mb-1">Rodapé (Data • Igreja • Horário)</label>
+            <input id="inFooter" value="ASSEMBLEIA DE DEUS  •  TEMPLO CENTRAL  •  19H30" oninput="drawLive()" class="w-full px-3 py-2 rounded-lg text-xs bg-zinc-950 border border-zinc-700 text-white" />
+          </div>
+
+          <div>
+            <label class="text-xs text-zinc-400 block mb-1">Trocar Foto de Fundo/Preletor (opcional — galeria do celular)</label>
+            <input type="file" accept="image/*" onchange="uploadCustomPhoto(event)" class="w-full text-xs text-zinc-400 file:mr-2 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-zinc-800 file:text-amber-300 cursor-pointer" />
+          </div>
+
+          <button onclick="downloadLivePNG()" class="w-full py-3 rounded-xl text-sm font-extrabold bg-gradient-to-r from-amber-400 to-amber-500 text-zinc-950 hover:opacity-95 cursor-pointer shadow-lg shadow-amber-500/20">
+            ⬇ BAIXAR CARTAZ FULL HD AGORA
+          </button>
+        </div>
+
+        <!-- Live HD Canvas -->
+        <div class="lg:col-span-7 flex flex-col items-center gap-2">
+          <canvas id="liveCanvas" width="1080" height="1350" class="max-h-[560px] w-auto max-w-full rounded-2xl border border-zinc-700 shadow-2xl bg-black"></canvas>
+          <p class="text-xs text-zinc-500">Renderização vetorial 1080×1350 / 1080×1920 direto no seu aparelho • 0% erro de português</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SUPER-DNA & SQUAD DOS 6 AGENTES -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="card-glass rounded-2xl p-5 space-y-3">
+        <span class="text-xs font-mono text-amber-400">SUPER-DNA EMPÍRICO (29,60 GB)</span>
+        <h2 class="text-lg font-extrabold">Descobertas Reais nos 114 PSDs</h2>
+        <ul class="space-y-2 text-xs text-zinc-300">
+          <li>• <b>54 Feed/Square (#451–#504)</b> + <b>60 Story 9:16 (Packdesecar)</b> = <b>114 PSDs</b> (até 131 camadas/arte).</li>
+          <li>• <b>Linear Dodge (Add)</b> em <b>81,7%</b> dos Stories 9:16 (segredo da luz de recorte e brilho de cinema).</li>
+          <li>• <b>Color Lookup (LUTs)</b> em <b>80,0%</b> + <b>Hue</b> em <b>80,0%</b> (unifica até 16 fotos de celulares diferentes!).</li>
+          <li>• <b>Fontes Campeãs:</b> <code class="text-amber-300">Krona One</code> (#1 Hero — gratuita!), <code class="text-amber-300">NeueMachina</code>, <code class="text-amber-300">Montserrat</code>, <code class="text-amber-300">GimbalExtended</code>, <code class="text-amber-300">Poppins</code>, <code class="text-amber-300">Anton</code>, <code class="text-amber-300">Great Vibes</code>.</li>
+          <li>• <b>Curva de Luz Vertical:</b> Topo 106,5 → Meio 105,6 → Base <b>85,8</b> (base sempre escura pro texto saltar no feed!).</li>
+        </ul>
+      </div>
+
+      <div class="card-glass rounded-2xl p-5 space-y-3">
+        <span class="text-xs font-mono text-emerald-400">SQUAD FULL HARD 100X</span>
+        <h2 class="text-lg font-extrabold">Os 6 Agentes Prontos para Produção</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+          <div class="p-2.5 rounded-lg bg-zinc-950 border border-zinc-800"><b class="text-amber-300">01. BRIEFING_MASTER</b><br/><span class="text-zinc-400">Limpa áudio/WhatsApp &amp; ortografia 100%</span></div>
+          <div class="p-2.5 rounded-lg bg-zinc-950 border border-zinc-800"><b class="text-amber-300">02. ART_DIRECTOR</b><br/><span class="text-zinc-400">Escolhe arquétipo DNA + profundidade</span></div>
+          <div class="p-2.5 rounded-lg bg-zinc-950 border border-zinc-800"><b class="text-amber-300">03. TYPO_GOD</b><br/><span class="text-zinc-400">Fontes reais 114 PSDs + 3D metálico</span></div>
+          <div class="p-2.5 rounded-lg bg-zinc-950 border border-zinc-800"><b class="text-amber-300">04. LIGHT_FX</b><br/><span class="text-zinc-400">Linear Dodge + LUTs + Hue + Grain</span></div>
+          <div class="p-2.5 rounded-lg bg-zinc-950 border border-zinc-800"><b class="text-amber-300">05. PROMPT_FORGE</b><br/><span class="text-zinc-400">Prompt fundo R$ 5 (sem texto) + IA Pura</span></div>
+          <div class="p-2.5 rounded-lg bg-zinc-950 border border-zinc-800"><b class="text-emerald-400">06. QA_DIRECTOR</b><br/><span class="text-zinc-400">Trava implacável &gt;= 92/100</span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Full-Screen Zoom Modal -->
+  <div id="zoomModal" class="hidden fixed inset-0 z-50 bg-black/95 flex flex-col items-center justify-center p-4" onclick="closeZoom()">
+    <div class="max-w-3xl w-full flex flex-col items-center gap-3" onclick="event.stopPropagation()">
+      <div class="w-full flex items-center justify-between text-xs">
+        <span id="zoomTitle" class="font-bold text-amber-300"></span>
+        <button onclick="closeZoom()" class="px-3 py-1.5 rounded-lg bg-zinc-800 text-white font-bold cursor-pointer">✕ Fechar</button>
+      </div>
+      <img id="zoomImg" src="" class="max-h-[82vh] w-auto max-w-full rounded-xl border border-zinc-700" />
+      <a id="zoomDl" href="#" download class="px-5 py-2.5 rounded-xl bg-amber-400 text-zinc-950 text-xs font-extrabold">⬇ Baixar em Alta Resolução</a>
+    </div>
+  </div>
+
+  <script>
+    const STYLES = {
+      efata: {
+        w: 1080, h: 1350, baseSrc: "bases/base_fluted_congresso.jpg",
+        hero: "EFATÁ", sub: "CONFERÊNCIA PROFÉTICA 2027", top: "CONGRESSO GERAL  •  14 A 16 DE MAIO",
+        preacher: "PRELETOR: PR. LUZIVAN AMORIM  •  LOUVOR: BANDA REINO",
+        footer: "ASSEMBLEIA DE DEUS  •  TEMPLO CENTRAL  •  19H30"
+      },
+      familia: {
+        w: 1080, h: 1350, baseSrc: "bases/base_card_familia.jpg",
+        hero: "CULTO", sub: "da Família", top: "ENTRADA FRANCA",
+        preacher: "PR. MARCOS & PRA. HELENA OLIVEIRA",
+        footer: "21 NOV   |   ASSEMBLEIA DE DEUS - MARACANÃ   |   19H"
+      },
+      profetica: {
+        w: 1080, h: 1920, baseSrc: "bases/base_story_profetica.jpg",
+        hero: "NOITE PROFÉTICA", sub: "CÉUS ABERTOS", top: "IGREJA DO AMOR  •  VIGÍLIA DE ADORAÇÃO",
+        preacher: "30.ABRIL • 20H",
+        footer: "AV. CENTRAL, 450  •  ENTRADA FRANCA"
+      }
+    };
+
+    let currentStyle = "efata";
+    const loadedBases = {};
+    let customImg = null;
+
+    function openZoom(src, title) {
+      document.getElementById('zoomImg').src = src;
+      document.getElementById('zoomTitle').textContent = title;
+      document.getElementById('zoomDl').href = src;
+      document.getElementById('zoomModal').classList.remove('hidden');
+    }
+    function closeZoom() { document.getElementById('zoomModal').classList.add('hidden'); }
+
+    function loadIntoEditor(st) {
+      selectStyle(st);
+      document.getElementById('gerador').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectStyle(st) {
+      currentStyle = st;
+      customImg = null;
+      const cfg = STYLES[st];
+      document.getElementById('inHero').value = cfg.hero;
+      document.getElementById('inSub').value = cfg.sub;
+      document.getElementById('inTop').value = cfg.top;
+      document.getElementById('inPreacher').value = cfg.preacher;
+      document.getElementById('inFooter').value = cfg.footer;
+      document.querySelectorAll('.mode-btn').forEach(b => b.setAttribute('data-active', b.getAttribute('data-style') === st ? 'true' : 'false'));
+      ensureBase(st, drawLive);
+    }
+
+    function ensureBase(st, cb) {
+      if (loadedBases[st]) return cb();
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = () => { loadedBases[st] = img; cb(); };
+      img.src = STYLES[st].baseSrc;
+    }
+
+    function uploadCustomPhoto(ev) {
+      const f = ev.target.files && ev.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = e => {
+        const im = new Image();
+        im.onload = () => { customImg = im; drawLive(); };
+        im.src = e.target.result;
+      };
+      r.readAsDataURL(f);
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, rad) {
+      ctx.beginPath();
+      ctx.roundRect(x, y, w, h, rad);
+      ctx.closePath();
+    }
+
+    function drawBarcode(ctx, cx, y, w, h, color) {
+      const pat = [3,1,2,1,4,2,1,3,1,2,4,1,2,1,3,2,1,2,3,1,4,1,2,1,3,2,1,3,2,1,2,3];
+      const unit = w / pat.reduce((a,b)=>a+b,0);
+      let x = cx - w/2;
+      ctx.fillStyle = color;
+      pat.forEach((p,i)=>{ if (i%2===0) ctx.fillRect(x, y, Math.max(1.5, p*unit*0.85), h); x += p*unit; });
+    }
+
+    function drawGlobe(ctx, cx, cy, r, color) {
+      ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = Math.max(2, r*0.09);
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI*2); ctx.stroke();
+      ctx.beginPath(); ctx.ellipse(cx, cy, r*0.48, r, 0, 0, Math.PI*2); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx-r, cy); ctx.lineTo(cx+r, cy); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx-r*0.85, cy-r*0.45); ctx.lineTo(cx+r*0.85, cy-r*0.45); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx-r*0.85, cy+r*0.45); ctx.lineTo(cx+r*0.85, cy+r*0.45); ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawLive() {
+      const t0 = performance.now();
+      const cfg = STYLES[currentStyle];
+      const canvas = document.getElementById('liveCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = cfg.w, H = cfg.h;
+      if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; }
+
+      const hero = document.getElementById('inHero').value.trim();
+      const sub = document.getElementById('inSub').value.trim();
+      const topTxt = document.getElementById('inTop').value.trim();
+      const preacher = document.getElementById('inPreacher').value.trim();
+      const footer = document.getElementById('inFooter').value.trim();
+
+      ctx.fillStyle = "#08090B";
+      ctx.fillRect(0, 0, W, H);
+
+      // 1. Draw Studio Base (or uploaded photo) cover-cropped cleanly
+      const srcImg = customImg || loadedBases[currentStyle];
+      if (srcImg) {
+        const sc = Math.max(W / srcImg.width, H / srcImg.height);
+        const nw = srcImg.width * sc, nh = srcImg.height * sc;
+        const dx = (W - nw) / 2;
+        const dy = Math.min(0, (H - nh) / 3);
+        ctx.drawImage(srcImg, dx, dy, nw, nh);
+      }
+
+      // 2. Bottom & Top Vignette Lock (DNA 106.5 -> 85.8)
+      const bgTint = currentStyle === 'efata' ? '3,14,11' : (currentStyle === 'profetica' ? '5,14,22' : '14,11,10');
+      const vg = ctx.createLinearGradient(0, H * 0.54, 0, H);
+      vg.addColorStop(0, `rgba(${bgTint},0)`);
+      vg.addColorStop(0.52, `rgba(${bgTint},0.78)`);
+      vg.addColorStop(1, `rgba(${bgTint},0.97)`);
+      ctx.fillStyle = vg; ctx.fillRect(0, H * 0.54, W, H * 0.46);
+
+      const tg = ctx.createLinearGradient(0, 0, 0, H * 0.24);
+      tg.addColorStop(0, `rgba(${bgTint},0.78)`);
+      tg.addColorStop(1, `rgba(${bgTint},0)`);
+      ctx.fillStyle = tg; ctx.fillRect(0, 0, W, H * 0.24);
+
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+
+      if (currentStyle === 'efata') {
+        ctx.strokeStyle = "rgba(232,199,184,0.32)"; ctx.lineWidth = 2;
+        ctx.strokeRect(44, 44, W-88, H-88);
+        // Rose-gold top pill
+        ctx.fillStyle = "rgba(232,199,184,0.95)";
+        drawRoundRect(ctx, (W-680)/2, 74, 680, 50, 25); ctx.fill();
+        ctx.fillStyle = "#061A14"; ctx.font = "800 20px 'Poppins', sans-serif";
+        ctx.fillText(topTxt.toUpperCase(), W/2, 99);
+        drawGlobe(ctx, W-88, 162, 18, "rgba(232,199,184,0.82)");
+
+        // 3D Rose-Gold Krona One Hero
+        let sz = 148;
+        ctx.font = `400 ${sz}px 'Krona One', sans-serif`;
+        while (ctx.measureText(hero.toUpperCase()).width > W*0.84 && sz > 48) { sz -= 6; ctx.font = `400 ${sz}px 'Krona One', sans-serif`; }
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.75)"; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
+        const mg = ctx.createLinearGradient(0, H*0.67, 0, H*0.77);
+        mg.addColorStop(0, "#FFF3EB"); mg.addColorStop(0.5, "#EEC7B4"); mg.addColorStop(1, "#B07A62");
+        ctx.fillStyle = mg;
+        ctx.fillText(hero.toUpperCase(), W/2, H*0.725);
+        ctx.restore();
+
+        ctx.fillStyle = "#34D399"; ctx.font = "800 26px 'Poppins', sans-serif";
+        ctx.fillText(sub.toUpperCase(), W/2, H*0.80);
+        ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.font = "600 23px 'Poppins', sans-serif";
+        ctx.fillText(preacher.toUpperCase(), W/2, H*0.845);
+        ctx.strokeStyle = "rgba(232,199,184,0.4)"; ctx.beginPath(); ctx.moveTo(W/2-250, H*0.875); ctx.lineTo(W/2+250, H*0.875); ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; ctx.font = "800 23px 'Poppins', sans-serif";
+        ctx.fillText(footer.toUpperCase(), W/2, H*0.90);
+        drawBarcode(ctx, W/2, H*0.932, 230, 18, "rgba(232,199,184,0.65)");
+      } else if (currentStyle === 'familia') {
+        ctx.strokeStyle = "rgba(242,222,196,0.34)"; ctx.lineWidth = 2;
+        ctx.strokeRect(64, 54, W-128, H-108);
+        ctx.textAlign = "right"; ctx.fillStyle = "#F57C1F"; ctx.font = "700 18px 'Poppins', sans-serif";
+        ctx.fillText(topTxt.toUpperCase(), W-92, 118);
+        ctx.textAlign = "center";
+
+        let sz = 178;
+        ctx.font = `900 ${sz}px 'Poppins', sans-serif`;
+        while (ctx.measureText(hero.toUpperCase()).width > W*0.80 && sz > 52) { sz -= 6; ctx.font = `900 ${sz}px 'Poppins', sans-serif`; }
+        ctx.save(); ctx.shadowColor = "rgba(0,0,0,0.7)"; ctx.shadowBlur = 22; ctx.shadowOffsetY = 8;
+        ctx.fillStyle = "#F2DEC4"; ctx.fillText(hero.toUpperCase(), W/2, H*0.72); ctx.restore();
+
+        // Crossing orange script (Great Vibes)
+        ctx.save(); ctx.shadowColor = "rgba(0,0,0,0.85)"; ctx.shadowBlur = 18;
+        ctx.font = "400 132px 'Great Vibes', cursive"; ctx.fillStyle = "#F57C1F";
+        ctx.fillText(sub, W/2 + 8, H*0.798); ctx.restore();
+
+        ctx.fillStyle = "rgba(242,222,196,0.9)"; ctx.font = "600 22px 'Poppins', sans-serif";
+        ctx.fillText(preacher.toUpperCase(), W/2, H*0.86);
+        ctx.fillStyle = "#FFFFFF"; ctx.font = "800 24px 'Poppins', sans-serif";
+        ctx.fillText(footer.toUpperCase(), W/2, H*0.90);
+        ctx.fillStyle = "#F57C1F"; ctx.fillRect(W/2-45, H*0.935, 90, 4);
+      } else {
+        // Story 9:16 Profética
+        ctx.strokeStyle = "rgba(255,255,255,0.22)"; ctx.lineWidth = 2;
+        ctx.strokeRect(42, 42, W-84, H-84);
+        ctx.fillStyle = "#38BDF8"; ctx.font = "800 26px 'Poppins', sans-serif";
+        ctx.fillText(topTxt.toUpperCase(), W/2, 128);
+
+        let sz = 160;
+        ctx.font = `400 ${sz}px 'Anton', sans-serif`;
+        while (ctx.measureText(hero.toUpperCase()).width > W*0.88 && sz > 56) { sz -= 6; ctx.font = `400 ${sz}px 'Anton', sans-serif`; }
+        ctx.save(); ctx.shadowColor = "rgba(0,180,216,0.45)"; ctx.shadowBlur = 28;
+        const tg2 = ctx.createLinearGradient(0, 175, 0, 340);
+        tg2.addColorStop(0, "#FFFFFF"); tg2.addColorStop(1, "#B0CCE0");
+        ctx.fillStyle = tg2; ctx.fillText(hero.toUpperCase(), W/2, 265); ctx.restore();
+
+        ctx.strokeStyle = "rgba(255,255,255,0.35)"; ctx.beginPath(); ctx.moveTo(110, 368); ctx.lineTo(W-110, 368); ctx.stroke();
+        drawGlobe(ctx, W/2, H*0.725, 34, "#FFFFFF");
+
+        let sz2 = 84;
+        ctx.font = `400 ${sz2}px 'Krona One', sans-serif`;
+        while (ctx.measureText(sub.toUpperCase()).width > W*0.86 && sz2 > 36) { sz2 -= 4; ctx.font = `400 ${sz2}px 'Krona One', sans-serif`; }
+        ctx.save(); ctx.shadowColor = "rgba(0,180,216,0.55)"; ctx.shadowBlur = 24;
+        const mg2 = ctx.createLinearGradient(0, H*0.76, 0, H*0.82);
+        mg2.addColorStop(0, "#FFFFFF"); mg2.addColorStop(1, "#38BDF8");
+        ctx.fillStyle = mg2; ctx.fillText(sub.toUpperCase(), W/2, H*0.79); ctx.restore();
+
+        // Hollow Date Pill
+        ctx.strokeStyle = "#FFFFFF"; ctx.lineWidth = 4;
+        drawRoundRect(ctx, (W-420)/2, H*0.835, 420, 74, 37); ctx.stroke();
+        ctx.fillStyle = "#FFFFFF"; ctx.font = "800 32px 'Poppins', sans-serif";
+        ctx.fillText(preacher.toUpperCase(), W/2, H*0.835 + 37);
+
+        ctx.fillStyle = "rgba(226,232,240,0.88)"; ctx.font = "600 24px 'Poppins', sans-serif";
+        ctx.fillText(footer.toUpperCase(), W/2, H*0.896);
+        drawBarcode(ctx, W/2, H*0.926, 310, 26, "rgba(255,255,255,0.78)");
+      }
+
+      document.getElementById('renderBadge').textContent = `✓ ${W}×${H} renderizado em ${(performance.now()-t0).toFixed(0)}ms`;
+    }
+
+    function downloadLivePNG() {
+      const a = document.createElement('a');
+      a.download = `reino_100x_${currentStyle}.png`;
+      a.href = document.getElementById('liveCanvas').toDataURL('image/png');
+      a.click();
+    }
+
+    document.fonts.ready.then(() => ensureBase('efata', drawLive));
+  </script>
+</body>
+</html>

@@ -1,0 +1,1294 @@
+{
+  "total_psds_dissected": 114,
+  "avg_layers_per_psd": 49.1,
+  "max_layers_in_psd": 131,
+  "min_layers_in_psd": 0,
+  "formats_distribution": {
+    "Story 9:16": 60,
+    "Quadrado 1:1": 39,
+    "Feed Retrato 4:5": 15
+  },
+  "categories_distribution": {
+    "Culto / Celebração": 46,
+    "Culto / Geral": 26,
+    "Agenda / Preletor / Live": 21,
+    "Jovens / Adolescentes": 17,
+    "Música / Louvor / Adoração": 16,
+    "Congresso / Conferência": 8,
+    "Vigília / Oração / Clamor": 8,
+    "Mulheres / Irmãs": 8,
+    "Festividade / Aniversário": 4,
+    "Santa Ceia": 4,
+    "Homens / Varões": 2,
+    "Campanha / Propósito": 2
+  },
+  "archetypes_distribution": {
+    "Híbrido Atmosférico / Contemporâneo": 26,
+    "Editorial Clean / Claro Moderno": 20,
+    "Noite Profética / Azul Neon & Atmosfera": 20,
+    "Dourado Solene / Realeza": 20,
+    "Quente / Dourado & Terra Editorial": 19,
+    "Monocromático Dramático / Alto Contraste": 7,
+    "Azul Profundo / Institucional Solene": 2
+  },
+  "temperature_distribution": {
+    "quente": 48,
+    "fria": 48,
+    "neutra": 18
+  },
+  "lighting_metrics": {
+    "avg_brightness": 100.5,
+    "avg_contrast_std": 64.1,
+    "avg_dark_ratio_pct": 35.1,
+    "vertical_luminance_curve": {
+      "top_avg": 106.5,
+      "mid_avg": 105.6,
+      "bottom_avg": 89.6
+    }
+  },
+  "typography_dna": {
+    "top_fonts_overall": [
+      [
+        "NeueMachina-Ultrabold",
+        30
+      ],
+      [
+        "KronaOne-Regular",
+        24
+      ],
+      [
+        "Montserrat-Bold",
+        17
+      ],
+      [
+        "Sundry-Bold",
+        12
+      ],
+      [
+        "GimbalExtended-Regular",
+        11
+      ],
+      [
+        "Montserrat-Medium",
+        11
+      ],
+      [
+        "AdobeInvisFont",
+        9
+      ],
+      [
+        "NersansThree",
+        9
+      ],
+      [
+        "Poppins-Medium",
+        8
+      ],
+      [
+        "Montserrat-ExtraBold",
+        8
+      ],
+      [
+        "TuskerGrotesk-3700Bold",
+        8
+      ],
+      [
+        "Sora-Light",
+        7
+      ],
+      [
+        "Carbona-Regular",
+        7
+      ],
+      [
+        "Montserrat-Black",
+        7
+      ],
+      [
+        "Sora-Bold",
+        6
+      ],
+      [
+        "Carbona-Bold",
+        6
+      ],
+      [
+        "Montserrat-Regular",
+        6
+      ],
+      [
+        "MonumentExtended-Medium",
+        6
+      ],
+      [
+        "MonumentExtended-Bold",
+        6
+      ],
+      [
+        "PPNeueMachina-InktrapUltrabold",
+        6
+      ],
+      [
+        "Sora-Regular",
+        5
+      ],
+      [
+        "Poppins-Bold",
+        5
+      ],
+      [
+        "Montserrat-SemiBold",
+        5
+      ],
+      [
+        "Blisstwin-Regular",
+        5
+      ],
+      [
+        "MonumentExtended-Book",
+        5
+      ],
+      [
+        "Poppins-ExtraBold",
+        4
+      ],
+      [
+        "Poppins-Light",
+        4
+      ],
+      [
+        "Poppins-Regular",
+        4
+      ],
+      [
+        "TuskerGrotesk-5500Medium",
+        4
+      ],
+      [
+        "TrajanPro3-Bold",
+        4
+      ],
+      [
+        "Dominate-Regular",
+        4
+      ],
+      [
+        "TuskerGrotesk-4500Medium",
+        4
+      ],
+      [
+        "SerreriaSobria",
+        3
+      ],
+      [
+        "AntipastoPro-DemiBold",
+        3
+      ],
+      [
+        "AntipastoPro",
+        3
+      ]
+    ],
+    "top_hero_display_fonts": [
+      [
+        "KronaOne-Regular",
+        26
+      ],
+      [
+        "GimbalExtended-Regular",
+        15
+      ],
+      [
+        "NersansThree",
+        12
+      ],
+      [
+        "NeueMachina-Ultrabold",
+        8
+      ],
+      [
+        "Sundry-Bold",
+        8
+      ],
+      [
+        "Poppins-Medium",
+        6
+      ],
+      [
+        "Poppins-ExtraBold",
+        6
+      ],
+      [
+        "Montserrat-Bold",
+        6
+      ],
+      [
+        "Carbona-Regular",
+        6
+      ],
+      [
+        "Afterglow-Regular",
+        5
+      ],
+      [
+        "CarentroDEMO",
+        5
+      ],
+      [
+        "AdobeInvisFont",
+        5
+      ],
+      [
+        "Montserrat-ExtraBold",
+        4
+      ],
+      [
+        "Messapia-Bold",
+        4
+      ],
+      [
+        "Dominate-Regular",
+        4
+      ],
+      [
+        "TuskerGrotesk-3700Bold",
+        4
+      ],
+      [
+        "Poppins-Bold",
+        3
+      ],
+      [
+        "Carbona-Bold",
+        3
+      ],
+      [
+        "Sora-Bold",
+        3
+      ],
+      [
+        "AkiraExpanded-SuperBold",
+        3
+      ],
+      [
+        "TrajanPro3-Bold",
+        3
+      ],
+      [
+        "TuskerGrotesk-4600Semibold",
+        3
+      ],
+      [
+        "GoboldBold",
+        2
+      ],
+      [
+        "RetroSignatureRegular",
+        2
+      ],
+      [
+        "TuskerGrotesk-5800Super",
+        2
+      ]
+    ],
+    "top_body_info_fonts": [
+      [
+        "KronaOne-Regular",
+        87
+      ],
+      [
+        "NersansThree",
+        58
+      ],
+      [
+        "Montserrat-Bold",
+        50
+      ],
+      [
+        "Sundry-Bold",
+        32
+      ],
+      [
+        "Montserrat-Medium",
+        25
+      ],
+      [
+        "NeueMachina-Ultrabold",
+        22
+      ],
+      [
+        "TuskerGrotesk-3700Bold",
+        16
+      ],
+      [
+        "Montserrat-ExtraBold",
+        14
+      ],
+      [
+        "Blisstwin-Regular",
+        13
+      ],
+      [
+        "MonumentExtended-Bold",
+        13
+      ],
+      [
+        "AkiraExpanded-SuperBold",
+        12
+      ],
+      [
+        "Montserrat-Black",
+        12
+      ],
+      [
+        "MonumentExtended-Medium",
+        11
+      ],
+      [
+        "TuskerGrotesk-4500Medium",
+        11
+      ],
+      [
+        "MonumentExtended-Regular",
+        10
+      ],
+      [
+        "GimbalExtended-Regular",
+        10
+      ],
+      [
+        "Atelier-Regular",
+        10
+      ],
+      [
+        "TrajanPro3-Bold",
+        8
+      ],
+      [
+        "Sora-Bold",
+        7
+      ],
+      [
+        "Sundry-Medium",
+        7
+      ],
+      [
+        "AdobeInvisFont",
+        7
+      ],
+      [
+        "PPNeueMachina-InktrapUltrabold",
+        7
+      ],
+      [
+        "Dominate-Regular",
+        7
+      ],
+      [
+        "Sora-Light",
+        6
+      ],
+      [
+        "Carbona-Bold",
+        6
+      ]
+    ],
+    "hero_vertical_zone_distribution": {
+      "mid": 104,
+      "bottom": 73,
+      "top": 47
+    },
+    "avg_title_to_body_scale_ratio": 7.44,
+    "median_title_to_body_scale_ratio": 4.3
+  },
+  "blend_modes_dna": {
+    "total_occurrences": [
+      [
+        "norm",
+        860
+      ],
+      [
+        "pass",
+        361
+      ],
+      [
+        "lddg",
+        139
+      ],
+      [
+        "hue ",
+        132
+      ],
+      [
+        "scrn",
+        120
+      ],
+      [
+        "diff",
+        94
+      ],
+      [
+        "mul ",
+        63
+      ],
+      [
+        "lum ",
+        41
+      ],
+      [
+        "over",
+        28
+      ],
+      [
+        "colr",
+        19
+      ],
+      [
+        "fdiv",
+        14
+      ],
+      [
+        "vlit",
+        13
+      ],
+      [
+        "lbrn",
+        9
+      ],
+      [
+        "hlit",
+        9
+      ],
+      [
+        "slit",
+        8
+      ],
+      [
+        "div ",
+        7
+      ],
+      [
+        "diss",
+        6
+      ],
+      [
+        "idiv",
+        3
+      ],
+      [
+        "lgcl",
+        3
+      ],
+      [
+        "llit",
+        2
+      ]
+    ],
+    "presence_in_psds": [
+      {
+        "mode": "lddg",
+        "psds": 66,
+        "pct": 57.9
+      },
+      {
+        "mode": "pass",
+        "psds": 54,
+        "pct": 47.4
+      },
+      {
+        "mode": "norm",
+        "psds": 54,
+        "pct": 47.4
+      },
+      {
+        "mode": "scrn",
+        "psds": 52,
+        "pct": 45.6
+      },
+      {
+        "mode": "hue ",
+        "psds": 48,
+        "pct": 42.1
+      },
+      {
+        "mode": "mul ",
+        "psds": 39,
+        "pct": 34.2
+      },
+      {
+        "mode": "diff",
+        "psds": 27,
+        "pct": 23.7
+      },
+      {
+        "mode": "lum ",
+        "psds": 24,
+        "pct": 21.1
+      },
+      {
+        "mode": "over",
+        "psds": 23,
+        "pct": 20.2
+      },
+      {
+        "mode": "fdiv",
+        "psds": 14,
+        "pct": 12.3
+      },
+      {
+        "mode": "vlit",
+        "psds": 13,
+        "pct": 11.4
+      },
+      {
+        "mode": "hlit",
+        "psds": 9,
+        "pct": 7.9
+      },
+      {
+        "mode": "colr",
+        "psds": 9,
+        "pct": 7.9
+      },
+      {
+        "mode": "slit",
+        "psds": 7,
+        "pct": 6.1
+      },
+      {
+        "mode": "div ",
+        "psds": 6,
+        "pct": 5.3
+      }
+    ]
+  },
+  "layer_effects_dna": {
+    "total_occurrences": [
+      [
+        "DropShadow",
+        77
+      ],
+      [
+        "GradientOverlay",
+        58
+      ],
+      [
+        "ColorOverlay",
+        56
+      ],
+      [
+        "InnerShadow",
+        37
+      ],
+      [
+        "BevelEmboss",
+        37
+      ],
+      [
+        "InnerGlow",
+        34
+      ],
+      [
+        "Stroke",
+        27
+      ],
+      [
+        "Satin",
+        15
+      ],
+      [
+        "OuterGlow",
+        7
+      ],
+      [
+        "PatternOverlay",
+        1
+      ]
+    ],
+    "presence_in_psds": [
+      {
+        "effect": "DropShadow",
+        "psds": 37,
+        "pct": 32.5
+      },
+      {
+        "effect": "ColorOverlay",
+        "psds": 32,
+        "pct": 28.1
+      },
+      {
+        "effect": "GradientOverlay",
+        "psds": 21,
+        "pct": 18.4
+      },
+      {
+        "effect": "Stroke",
+        "psds": 17,
+        "pct": 14.9
+      },
+      {
+        "effect": "InnerShadow",
+        "psds": 10,
+        "pct": 8.8
+      },
+      {
+        "effect": "InnerGlow",
+        "psds": 9,
+        "pct": 7.9
+      },
+      {
+        "effect": "BevelEmboss",
+        "psds": 9,
+        "pct": 7.9
+      },
+      {
+        "effect": "OuterGlow",
+        "psds": 3,
+        "pct": 2.6
+      },
+      {
+        "effect": "Satin",
+        "psds": 3,
+        "pct": 2.6
+      },
+      {
+        "effect": "PatternOverlay",
+        "psds": 1,
+        "pct": 0.9
+      }
+    ]
+  },
+  "finishing_adjustments_dna": {
+    "total_occurrences": [
+      [
+        "color_lookup",
+        61
+      ],
+      [
+        "exposure",
+        26
+      ],
+      [
+        "black_white",
+        14
+      ],
+      [
+        "curves",
+        13
+      ],
+      [
+        "levels",
+        9
+      ],
+      [
+        "vibrance",
+        1
+      ],
+      [
+        "hue_saturation",
+        1
+      ]
+    ],
+    "presence_in_psds": [
+      {
+        "adjustment": "color_lookup",
+        "psds": 48,
+        "pct": 42.1
+      },
+      {
+        "adjustment": "exposure",
+        "psds": 13,
+        "pct": 11.4
+      },
+      {
+        "adjustment": "curves",
+        "psds": 12,
+        "pct": 10.5
+      },
+      {
+        "adjustment": "black_white",
+        "psds": 10,
+        "pct": 8.8
+      },
+      {
+        "adjustment": "levels",
+        "psds": 9,
+        "pct": 7.9
+      },
+      {
+        "adjustment": "vibrance",
+        "psds": 1,
+        "pct": 0.9
+      },
+      {
+        "adjustment": "hue_saturation",
+        "psds": 1,
+        "pct": 0.9
+      }
+    ]
+  },
+  "common_top_level_groups": [
+    [
+      "AGRUPAR 1",
+      56
+    ],
+    [
+      "AGRUPAR 2",
+      50
+    ],
+    [
+      "BACKGROUND",
+      46
+    ],
+    [
+      "AGRUPAR 3",
+      33
+    ],
+    [
+      "AGRUPAR 4",
+      26
+    ],
+    [
+      "AGRUPAR 5",
+      25
+    ],
+    [
+      "AGRUPAR 7",
+      23
+    ],
+    [
+      "TEXTURA",
+      22
+    ],
+    [
+      "AGRUPAR 6",
+      22
+    ],
+    [
+      "TEXTO",
+      20
+    ],
+    [
+      "TEXTOS",
+      16
+    ],
+    [
+      "IMAGEM",
+      14
+    ],
+    [
+      "AGRUPAR 8",
+      14
+    ],
+    [
+      "INFO",
+      13
+    ],
+    [
+      "LUZ",
+      13
+    ],
+    [
+      "FX",
+      13
+    ],
+    [
+      "ELEMENTOS",
+      9
+    ],
+    [
+      "AGRUPAR 10",
+      8
+    ],
+    [
+      "LOCAL",
+      7
+    ],
+    [
+      "LUZES",
+      7
+    ],
+    [
+      "EFEITO",
+      6
+    ],
+    [
+      "LOGO",
+      6
+    ],
+    [
+      "TITULO",
+      6
+    ],
+    [
+      "COMPLEMENTAR",
+      6
+    ],
+    [
+      "BG - FUNDO",
+      6
+    ],
+    [
+      "AGRUPAR 9",
+      6
+    ],
+    [
+      "DATA",
+      5
+    ],
+    [
+      "FILTRO CAMERA RAW",
+      5
+    ],
+    [
+      "IMAGENS",
+      4
+    ],
+    [
+      "AJUSTES",
+      4
+    ]
+  ],
+  "archetype_palette_samples": {
+    "Híbrido Atmosférico / Contemporâneo": [
+      {
+        "art_id": "451",
+        "dominant": [
+          "#040404",
+          "#E3E3E3",
+          "#CECDCD",
+          "#47383E",
+          "#8EB2B7"
+        ],
+        "accent": "#39141D"
+      },
+      {
+        "art_id": "454",
+        "dominant": [
+          "#0A669E",
+          "#033A68",
+          "#092353",
+          "#004F86",
+          "#044C93"
+        ],
+        "accent": "#004F86"
+      },
+      {
+        "art_id": "455",
+        "dominant": [
+          "#0101F8",
+          "#F1F2F4",
+          "#E2E3E9",
+          "#BCCADC",
+          "#2F356B"
+        ],
+        "accent": "#0101F8"
+      },
+      {
+        "art_id": "464",
+        "dominant": [
+          "#033B55",
+          "#005778",
+          "#99BEC0",
+          "#D9D0CE",
+          "#012D46"
+        ],
+        "accent": "#005778"
+      },
+      {
+        "art_id": "466",
+        "dominant": [
+          "#B1E122",
+          "#161824",
+          "#0C2341",
+          "#101321",
+          "#3E4554"
+        ],
+        "accent": "#B1E122"
+      },
+      {
+        "art_id": "474",
+        "dominant": [
+          "#6EA5CA",
+          "#3C758B",
+          "#262D30",
+          "#1C1A17",
+          "#39555D"
+        ],
+        "accent": "#3C758B"
+      }
+    ],
+    "Editorial Clean / Claro Moderno": [
+      {
+        "art_id": "452",
+        "dominant": [
+          "#F4F4F4",
+          "#CFD1D0",
+          "#262626",
+          "#444545",
+          "#EBEBEB"
+        ],
+        "accent": "#6BA69D"
+      },
+      {
+        "art_id": "461",
+        "dominant": [
+          "#F6F6F7",
+          "#252525",
+          "#E8E7EA",
+          "#F0F0F1",
+          "#F4F4F5"
+        ],
+        "accent": "#A596B3"
+      },
+      {
+        "art_id": "470",
+        "dominant": [
+          "#EDECEB",
+          "#EDEEED",
+          "#EADFD1",
+          "#272727",
+          "#7A5F63"
+        ],
+        "accent": "#7A5F63"
+      },
+      {
+        "art_id": "473",
+        "dominant": [
+          "#F3F4F4",
+          "#2E2A30",
+          "#EAEEF4",
+          "#D2C2E8",
+          "#F1F0F4"
+        ],
+        "accent": "#61A1C7"
+      },
+      {
+        "art_id": "480",
+        "dominant": [
+          "#4AC0D3",
+          "#78CFDC",
+          "#54C5D6",
+          "#40BACE",
+          "#346167"
+        ],
+        "accent": "#40BACE"
+      },
+      {
+        "art_id": "481",
+        "dominant": [
+          "#DADAD8",
+          "#F4EEE3",
+          "#EDEAE1",
+          "#3588CE",
+          "#E3E4DD"
+        ],
+        "accent": "#3588CE"
+      }
+    ],
+    "Quente / Dourado & Terra Editorial": [
+      {
+        "art_id": "453",
+        "dominant": [
+          "#111212",
+          "#141212",
+          "#351D13",
+          "#1A1411",
+          "#D58E63"
+        ],
+        "accent": "#351D13"
+      },
+      {
+        "art_id": "456",
+        "dominant": [
+          "#261D1D",
+          "#EFE1E1",
+          "#3F2828",
+          "#1A1515",
+          "#855E5E"
+        ],
+        "accent": "#3F2828"
+      },
+      {
+        "art_id": "457",
+        "dominant": [
+          "#E64553",
+          "#423D3C",
+          "#623E3D",
+          "#9B4042",
+          "#403A3A"
+        ],
+        "accent": "#E64553"
+      },
+      {
+        "art_id": "458",
+        "dominant": [
+          "#D53333",
+          "#481C1C",
+          "#6E2427",
+          "#651D1F",
+          "#F3D3D1"
+        ],
+        "accent": "#A71E22"
+      },
+      {
+        "art_id": "460",
+        "dominant": [
+          "#010101",
+          "#000000",
+          "#0A0A0A",
+          "#5E3B3B",
+          "#9F9596"
+        ],
+        "accent": "#591C1C"
+      },
+      {
+        "art_id": "463",
+        "dominant": [
+          "#724143",
+          "#E0B1A2",
+          "#603C41",
+          "#BB716B",
+          "#8C4545"
+        ],
+        "accent": "#8C4545"
+      }
+    ],
+    "Monocromático Dramático / Alto Contraste": [
+      {
+        "art_id": "459",
+        "dominant": [
+          "#342E23",
+          "#171616",
+          "#1C1B19",
+          "#201F1D",
+          "#28241D"
+        ],
+        "accent": "#574C34"
+      },
+      {
+        "art_id": "472",
+        "dominant": [
+          "#121616",
+          "#212728",
+          "#323738",
+          "#5C5A59",
+          "#171B1B"
+        ],
+        "accent": "#212728"
+      },
+      {
+        "art_id": "478",
+        "dominant": [
+          "#1E1E1E",
+          "#2F2F30",
+          "#1B1B1B",
+          "#38383A",
+          "#666672"
+        ],
+        "accent": "#666672"
+      },
+      {
+        "art_id": "500",
+        "dominant": [
+          "#352D2A",
+          "#241F1C",
+          "#2A2625",
+          "#1D1A18",
+          "#181614"
+        ],
+        "accent": "#58473C"
+      },
+      {
+        "art_id": "501",
+        "dominant": [
+          "#343535",
+          "#292929",
+          "#E8F0ED",
+          "#1F1F1F",
+          "#141414"
+        ],
+        "accent": "#9BA19E"
+      },
+      {
+        "art_id": "P048",
+        "dominant": [
+          "#04060B",
+          "#13141B",
+          "#DAE2E8",
+          "#19475D",
+          "#8C99A3"
+        ],
+        "accent": "#051622"
+      }
+    ],
+    "Noite Profética / Azul Neon & Atmosfera": [
+      {
+        "art_id": "462",
+        "dominant": [
+          "#0D181F",
+          "#0C1C27",
+          "#FAF0DE",
+          "#144258",
+          "#0A283D"
+        ],
+        "accent": "#0A283D"
+      },
+      {
+        "art_id": "467",
+        "dominant": [
+          "#0F181A",
+          "#052E3D",
+          "#004E68",
+          "#226F81",
+          "#10272E"
+        ],
+        "accent": "#004E68"
+      },
+      {
+        "art_id": "471",
+        "dominant": [
+          "#110132",
+          "#2D0E51",
+          "#100131",
+          "#160336",
+          "#775C93"
+        ],
+        "accent": "#16003C"
+      },
+      {
+        "art_id": "475",
+        "dominant": [
+          "#435D7F",
+          "#272940",
+          "#1D2238",
+          "#141827",
+          "#3E3F57"
+        ],
+        "accent": "#16233B"
+      },
+      {
+        "art_id": "476",
+        "dominant": [
+          "#032F72",
+          "#0B52A0",
+          "#043371",
+          "#04387F",
+          "#021F4D"
+        ],
+        "accent": "#02245A"
+      },
+      {
+        "art_id": "479",
+        "dominant": [
+          "#3E0475",
+          "#7C57A1",
+          "#2B015B",
+          "#441A7C",
+          "#310262"
+        ],
+        "accent": "#2B015B"
+      }
+    ],
+    "Azul Profundo / Institucional Solene": [
+      {
+        "art_id": "465",
+        "dominant": [
+          "#EDEEF2",
+          "#020202",
+          "#010101",
+          "#000000",
+          "#11017C"
+        ],
+        "accent": "#11017C"
+      },
+      {
+        "art_id": "P053",
+        "dominant": [
+          "#211E2A",
+          "#2A4E78",
+          "#E2E5E5",
+          "#272F43",
+          "#85B4CC"
+        ],
+        "accent": "#2A4E78"
+      }
+    ],
+    "Dourado Solene / Realeza": [
+      {
+        "art_id": "468",
+        "dominant": [
+          "#2A1A17",
+          "#241A16",
+          "#75432E",
+          "#37251D",
+          "#572A20"
+        ],
+        "accent": "#572A20"
+      },
+      {
+        "art_id": "503",
+        "dominant": [
+          "#241114",
+          "#3F2428",
+          "#8F5A63",
+          "#68343C",
+          "#1B0D0F"
+        ],
+        "accent": "#54141B"
+      },
+      {
+        "art_id": "P010",
+        "dominant": [
+          "#1F0C0C",
+          "#0C0101",
+          "#2A2323",
+          "#8A7573",
+          "#D9C3C2"
+        ],
+        "accent": "#41090E"
+      },
+      {
+        "art_id": "P012",
+        "dominant": [
+          "#1E1410",
+          "#42231C",
+          "#2D1915",
+          "#CA9886",
+          "#ECD2C7"
+        ],
+        "accent": "#42231C"
+      },
+      {
+        "art_id": "P020",
+        "dominant": [
+          "#1C1411",
+          "#2A1813",
+          "#B27654",
+          "#984923",
+          "#481F12"
+        ],
+        "accent": "#984923"
+      },
+      {
+        "art_id": "P022",
+        "dominant": [
+          "#6C070D",
+          "#39090C",
+          "#140305",
+          "#AB8584",
+          "#AB0612"
+        ],
+        "accent": "#AB0612"
+      }
+    ]
+  },
+  "packs_included": [
+    "Packdesecar",
+    "pack_451_504"
+  ],
+  "pack_counts": {
+    "pack_451_504": 54,
+    "Packdesecar": 60
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "reino-design-100x-v2.0-super-dna",
+  "ecossistema": "REINO DESIGN — Fábrica Instantânea R$ 5 & Escola de Designers",
+  "fonte_dna_empirico": {
+    "pacotes_integrados": [
+      { "nome": "451 - 504 ARTES GOSPEL 2.0 (PSD)", "psds": 54, "tamanho_gb": 8.14, "foco": "Feed 1:1 & 4:5 Editorial Contemporâneo", "media_camadas": 26.7 },
+      { "nome": "Packdesecar (Google Drive)", "psds": 60, "tamanho_gb": 21.46, "foco": "Story 9:16 Superprodução & Congresso", "media_camadas": 69.3 }
+    ],
+    "total_psds_dissecados": 114,
+    "total_gb_analisados": 29.60,
+    "media_camadas_por_arte": 49.1,
+    "max_camadas": 131,
+    "formatos_reais": {
+      "Story 9:16 (1080x1920)": 60,
+      "Quadrado 1:1 (1300x1300 / 1200x1200 / 1080x1080)": 39,
+      "Feed Retrato 4:5 (1080x1350)": 15
+    },
+    "curva_luminosidade_vertical_real": {
+      "topo_medio": 106.5,
+      "meio_medio": 105.6,
+      "base_media": 89.6,
+      "base_story_9_16": 85.8,
+      "regra": "Base sempre ~16% mais escura (e até 20% mais escura em Story 9:16) para leitura instantânea no celular"
+    },
+    "blend_modes_super_dna_pct": {
+      "Linear Dodge / Add (rim light, glow cinematográfico)": 57.9,
+      "Linear Dodge em Story 9:16 (Packdesecar)": 81.7,
+      "Screen (flares, partículas, fumaça de luz)": 45.6,
+      "Hue (unificação tonal de múltiplos preletores)": 42.1,
+      "Hue em Story 9:16 (Packdesecar)": 80.0,
+      "Multiply (sombras, profundidade e textura)": 34.2,
+      "Difference / Divide (texturas e contrastes editoriais)": 23.7,
+      "Luminosity (nitidez / pele cinematográfica)": 21.1,
+      "Overlay (contraste dramático)": 20.2
+    },
+    "acabamento_luts_e_ajustes_pct": {
+      "Color Lookup / LUTs (unificação de cor nível cinema)": 42.1,
+      "Color Lookup / LUTs em Story 9:16 (Packdesecar)": 80.0,
+      "Exposure": 11.4,
+      "Curves": 10.5,
+      "Black & White (contraste / P&B seletivo)": 8.8,
+      "Levels": 7.9
+    },
+    "efeitos_camada_super_dna_pct": {
+      "DropShadow": 32.5,
+      "ColorOverlay": 28.1,
+      "GradientOverlay": 18.4,
+      "Stroke": 14.9,
+      "InnerShadow (efeito 3D Story)": 8.8,
+      "InnerGlow (brilho metálico interno Story)": 7.9,
+      "BevelEmboss (relevo 3D títulos de Congresso)": 7.9
+    },
+    "top_fontes_super_dna_114_psds": {
+      "hero_display_campeas": [
+        "KronaOne-Regular (26 títulos — #1 absoluto & gratuita Google Fonts!)",
+        "NeueMachina-Ultrabold / PPNeueMachina-Inktrap (36 ocorrências)",
+        "GimbalExtended-Regular (15 títulos — alternância estilizada de caixa)",
+        "NersansThree (12 títulos)",
+        "Sundry-Bold (12 artes)",
+        "TuskerGrotesk-3700Bold / 5800Super (14+ ocorrências)",
+        "MonumentExtended-Medium / Bold / Book (17+ ocorrências)",
+        "Montserrat-Bold / ExtraBold / Black (40+ ocorrências)",
+        "Poppins-Medium / Bold / ExtraBold (26+ ocorrências)",
+        "Carbona-Regular / Bold / Black (16+ ocorrências)",
+        "CarentroDEMO & Afterglow-Regular & TrajanPro3-Bold (Serif Solene / Épico)",
+        "Humane-Bold & PantonNarrow-Black (Condensada Gigante Behind-Subject)",
+        "RetroSignatureRegular & Authentic-Signature & HumanistSignature (Script)"
+      ]
+    }
+  },
+  "arquetipos_visuais_validados": [
+    {
+      "id": "fluted_glass_congresso",
+      "nome": "Fluted Glass Congresso 3D (DNA Packdesecar P002 — EFATÁ)",
+      "melhor_para": ["Congresso", "Conferência Multi-Preletor", "Festividade", "Story 9:16"],
+      "paleta": { "bg": "#061B17", "mid": "#0E5242", "accent": "#E8C7B8", "glow": "#34D399", "rodape": "#FFFFFF" },
+      "tipografia": { "hero": "KronaOne-Regular / NeueMachina-Ultrabold", "accent": "TrajanPro3-Bold", "info": "Montserrat-Bold" },
+      "assinatura_visual": "Fundo vidro canelado vertical (fluted glass) iluminado em esmeralda + pirâmide de preletores unificados por LUT/Hue + título 3D rose-gold metálico (BevelEmboss + InnerGlow) + selo pílula no topo + colunas laterais de nomes."
+    },
+    {
+      "id": "story_dupla_escala_neon",
+      "nome": "Story Dupla Escala Azul Neon (DNA Packdesecar P001)",
+      "melhor_para": ["Aniversário de Pastor", "Agenda de Preletor", "Culto Especial", "Story 9:16"],
+      "paleta": { "bg": "#02182B", "mid": "#006494", "accent": "#00B4D8", "titulo": "#FFFFFF", "rodape": "#E0F2FE" },
+      "tipografia": { "hero": "NeueMachina-Ultrabold / KronaOne-Regular", "accent": "Montserrat-Black", "info": "Montserrat-Bold" },
+      "assinatura_visual": "Retrato principal gigante + corpo inteiro recortado em primeiro plano na frente do título + mosaico sutil ao fundo + reflexo motion-blur de vidro nas bordas topo/base + pílula vazada com a data."
+    },
+    {
+      "id": "card_laranja_editorial",
+      "nome": "Card Editorial Quente (DNA Arte #453)",
+      "melhor_para": ["Culto da Família", "Culto de Domingo", "Ensino", "Feed 1:1 / 4:5"],
+      "paleta": { "bg": "#111212", "card": "#F57C1F", "titulo": "#F2DEC4", "script": "#F57C1F", "rodape": "#FFFFFF" },
+      "tipografia": { "hero": "Montserrat-Bold / Carbona-Bold", "accent": "RetroSignatureRegular", "info": "Poppins-SemiBold" },
+      "assinatura_visual": "Forma geométrica arredondada vibrante atrás do preletor + moldura hairline 1px + script cruzando título caixa alta + flare laranja desfocado no primeiro plano."
+    },
+    {
+      "id": "noite_profetica_behind",
+      "nome": "Noite Profética Text-Behind-Subject (DNA Arte #462)",
+      "melhor_para": ["Vigília", "Noite Profética", "Adoração", "Culto de Domingo"],
+      "paleta": { "bg": "#0D181F", "mid": "#144258", "titulo": "#FAF0DE", "accent": "#38BDF8", "rodape": "#FFFFFF" },
+      "tipografia": { "hero": "Humane-Bold / TuskerGrotesk-3700Bold", "accent": "Carbona-ExtraBold", "info": "Sora-Regular + Barcode" },
+      "assinatura_visual": "Multidão em dupla exposição azul petróleo + palavra condensada gigante empilhada ATRÁS do preletor recortado + ícone globo + código de barras no rodapé."
+    },
+    {
+      "id": "brutalista_jovens_colagem",
+      "nome": "Brutalista Jovens / Colagem Editorial (DNA Arte #451)",
+      "melhor_para": ["Culto de Jovens", "Adolescentes", "Acampamento"],
+      "paleta": { "bg": "#E9E9EB", "sujeito": "#111111 (P&B alto contraste)", "accent1": "#D81B60", "accent2": "#26C6DA", "fita": "#0D0D0D" },
+      "tipografia": { "hero": "PantonNarrow-Black / GimbalExtended-Regular", "accent": "Poppins-ExtraBold", "info": "PixelOperator8 / BDRmono2006" },
+      "assinatura_visual": "Sujeito P&B alto contraste + título em sílabas verticais com textura líquida + fita preta inclinada com versículo + papel rasgado."
+    },
+    {
+      "id": "conferencia_neon_eletrico",
+      "nome": "Conferência Neon & Impacto (DNA Artes #455 / #466)",
+      "melhor_para": ["Congresso", "Conferência", "Encontro", "Avivamento"],
+      "paleta": { "bg": "#0C1324", "mid": "#0C2341", "accent": "#B1E122", "alt_accent": "#0101F8", "titulo": "#FFFFFF" },
+      "tipografia": { "hero": "TuskerGrotesk-5800Super / AkiraExpanded-SuperBold", "accent": "GimbalExtended-Regular", "info": "Sora-Bold / MonumentExtended" },
+      "assinatura_visual": "Eco tipográfico em 3 larguras + acento lima neon (#B1E122) + glow Linear Dodge + grade técnica moderna."
+    },
+    {
+      "id": "dourado_solene_realeza",
+      "nome": "Dourado Solene / Realeza & Santa Ceia (DNA Artes #468 / #503 / Packdesecar)",
+      "melhor_para": ["Santa Ceia", "Congresso de Mulheres", "Círculo de Oração", "Aniversário"],
+      "paleta": { "bg": "#1B0D0F", "mid": "#3F2428", "gold_light": "#F3D39C", "gold_dark": "#B8823A", "accent": "#8F5A63" },
+      "tipografia": { "hero": "TrajanPro3-Bold / CarentroDEMO / Afterglow-Regular", "accent": "Authentic-Signature", "info": "Montserrat-SemiBold" },
+      "assinatura_visual": "Fundo borgonha/espresso profundo + serifada de luxo com GradientOverlay + BevelEmboss dourado + partículas em Linear Dodge/Screen + LUT quente."
+    },
+    {
+      "id": "editorial_clean_claro",
+      "nome": "Editorial Clean / Claro Contemporâneo (DNA Artes #452 / #461)",
+      "melhor_para": ["Estudo Bíblico", "EBD", "Culto Matinal", "Agenda Semanal"],
+      "paleta": { "bg": "#F4F4F4", "paper": "#EADFD1", "ink": "#252525", "accent": "#6BA69D", "alt_accent": "#3588CE" },
+      "tipografia": { "hero": "GoboldBold / Poppins-Bold", "accent": "SerreriaSobria", "info": "AntipastoPro-DemiBold / Sora-Light" },
+      "assinatura_visual": "Fundo off-white com textura de papel + tipografia grafite #252525 + respiro editorial + selo geométrico."
+    }
+  ],
+  "squad_agentes": [
+    {
+      "id": "agente_01_briefing_master",
+      "codigo": "BRIEFING_MASTER_100X",
+      "nome": "Agente 01 — Estrategista & Briefing Cirúrgico",
+      "system_prompt": "Você é o BRIEFING_MASTER_100X da REINO DESIGN (calibrado em 114 PSDs reais — 29,6 GB). Receba qualquer pedido informal do WhatsApp e devolva JSON cirúrgico: 1) Corrija 100% da ortografia PT-BR; 2) Separe Título Hero (2–4 palavras) + Complemento/Script; 3) Identifique se é Feed (1:1 / 4:5) ou Story Superprodução (9:16 — 1080x1920) e se há 1 preletor ou pirâmide multi-preletor; 4) Nunca invente data/hora/local faltante."
+    },
+    {
+      "id": "agente_02_art_director",
+      "codigo": "ART_DIRECTOR_100X",
+      "nome": "Agente 02 — Diretor de Arte & Composição (Super-DNA 114 PSDs)",
+      "system_prompt": "Você é o ART_DIRECTOR_100X da REINO DESIGN (Super-DNA de 114 PSDs: 54 Feed/Square + 60 Story 9:16 de até 131 camadas). Regras empíricas obrigatórias: Curva vertical Topo 106.5 -> Meio 105.6 -> Base 89.6 (85.8 em Story 9:16). Escolha uma técnica de profundidade comprovada: FLUTED GLASS + PIRÂMIDE MULTI-PRELETOR (Packdesecar P002), DUPLA ESCALA DE PRELETOR (P001), TEXT-BEHIND-SUBJECT (#462), HERO CARD GEOMÉTRICO (#453) ou COLAGEM BRUTALISTA P&B+COR (#451). Máximo 1 cor base + 1 acento vibrante + 1 neutro."
+    },
+    {
+      "id": "agente_03_typo_god",
+      "codigo": "TYPO_GOD_100X",
+      "nome": "Agente 03 — Mestre de Tipografia Gospel BR (114 PSDs)",
+      "system_prompt": "Você é o TYPO_GOD_100X da REINO DESIGN. Use o ranking real dos 114 PSDs: Hero Wide/Impacto = KronaOne-Regular (#1 absoluto, 26 títulos, gratuita!), NeueMachina-Ultrabold (36x), GimbalExtended-Regular (15x), NersansThree (12x), Sundry-Bold (12x), MonumentExtended (17x); Condensada Gigante = TuskerGrotesk-3700Bold/5800Super, Humane-Bold, PantonNarrow-Black; Solene/Épico = TrajanPro3-Bold, CarentroDEMO, Afterglow-Regular; Corpo/Info = Montserrat, Poppins, Sora, Carbona; Script = RetroSignature, Authentic-Signature. Em Story Congresso use tratamento 3D (BevelEmboss + InnerGlow + GradientOverlay metálico)."
+    },
+    {
+      "id": "agente_04_light_fx",
+      "codigo": "LIGHT_FX_100X",
+      "nome": "Agente 04 — Engenheiro de Iluminação, LUTs & Color Grading",
+      "system_prompt": "Você é o LIGHT_FX_100X da REINO DESIGN. Pilha de luz empírica dos 114 PSDs: Linear Dodge/Add em 57.9% geral e 81.7% dos Stories 9:16 (rim light intenso nos ombros/cabelo e optical flares); Hue Blend Mode em 80% dos Stories + Color Lookup (LUTs) em 80% dos Stories (segredo para unificar fotos de celulares diferentes de múltiplos pastores em uma só paleta cinematográfica!); Screen em 45.6% (fumaça/partículas); Multiply em 34.2% (sombras/vinheta base); Camera Raw + Film Grain 14–18%."
+    },
+    {
+      "id": "agente_05_prompt_forge",
+      "codigo": "PROMPT_FORGE_100X",
+      "nome": "Agente 05 — Compilador Multi-Motor (Modo R$ 5 + IA Pura + Receita PSD)",
+      "system_prompt": "Você é o PROMPT_FORGE_100X da REINO DESIGN. Compile sempre 3 saídas: (1) prompt_fundo_hibrido_5reais em inglês SEM TEXTO e SEM ROSTOS (fluted glass / volumetric fog / rim light / bottom dark vignette / 35mm grain — para o Motor Instantâneo aplicar foto real + tipografia vetorial a custo de centavos); (2) prompt_completo para Gemini/Kling/Flux; (3) receita_psd em português com ordem das camadas, Linear Dodge, Hue e Color Lookup LUT para a Escola de Designers."
+    },
+    {
+      "id": "agente_06_qa_director",
+      "codigo": "QA_DIRECTOR_100X",
+      "nome": "Agente 06 — Auditor Crítico Implacável (Trava >= 92/100)",
+      "system_prompt": "Você é o QA_DIRECTOR_100X da REINO DESIGN. Audite em 10 critérios (0–100). Reprove qualquer arte < 92/100 ou com qualquer erro ortográfico, rosto distorcido, falta de unificação de cor entre preletores ou rodapé sem contraste no mobile."
+    }
+  ]
+}
